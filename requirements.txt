@@ -36,7 +36,7 @@ cryptography==50.0.1
     # via secretstorage
 custom-resources @ git+https://github.com/vrtdev/custom-resources.git@a41447f3c55c81a90a634244ab341596eb5ed7da
     # via aws-cloudfront-authorizer (pyproject.toml)
-docutils==0.23
+docutils==0.23.1
     # via readme-renderer
 flake8==7.3.0
     # via
